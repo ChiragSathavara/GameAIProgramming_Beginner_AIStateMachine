@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "GamePro\\x64\\Debug\\glm.obj",
+            "outputs": [
+                "GamePro\\x64\\Debug\\glm.cppm.ifc.dt.module.json",
+                "GamePro\\x64\\Debug\\glm.cppm.ifc.dt.d.json",
+                "GamePro\\x64\\Debug\\glm.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "glm",
+                    "source-path": "e:\\mentorships\\sanjaymadhav\\gamepro\\libs\\glm\\glm.cppm",
+                    "is-interface": true
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

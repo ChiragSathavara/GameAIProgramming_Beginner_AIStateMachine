@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "GamePro\\x64\\Debug\\glm.cppm.obj",
+            "outputs": [
+                "E:\\Mentorships\\SanjayMadhav\\GamePro\\GamePro\\x64\\Debug\\vc143.pdb",
+                "GamePro\\x64\\Debug\\",
+                "E:\\Mentorships\\SanjayMadhav\\GamePro\\GamePro\\x64\\Debug\\glm.cppm.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "glm",
+                    "source-path": "e:\\mentorships\\sanjaymadhav\\gamepro\\libs\\glm\\glm.cppm",
+                    "is-interface": true
+                }
+            ],
+            "requires": []
+        }
+    ]
+}
